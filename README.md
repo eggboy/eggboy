@@ -1,5 +1,5 @@
 ### Recent Blog Posts
-
+- [Running AI Agents with Agent Gateway for GKE](https://medium.com/google-cloud/running-ai-agents-with-agent-gateway-for-gke-259ebedd1612)
 - [GitHub Actions Runner Controller DinD on GKE Sandbox microVMs](https://github.com/eggboy/ghe-gke-microvm)
 - [Antigravity Enterprise Gateway with Open-Weight Models on Google Cloud Run GPU](https://github.com/eggboy/antigravity/tree/main/antigravity-byom)
 - [GKE Managed OpenTelemetry for ADK agent](https://github.com/eggboy/gke-adk-otel)
